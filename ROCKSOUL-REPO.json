@@ -5,7 +5,7 @@
   "provider": "github",
   "github_repository": "rocksoul-legend",
   "tracking": {
-    "master_todo": "../MASTER-TODO.json"
+    "master_todo": "../todo/rocksoul-legend.json"
   },
   "automation": {
     "sync_enabled": true,
